@@ -1,4 +1,4 @@
-# Welcome to the PLAYER-SDK WiKi
+h1. INDEX
 ***
 1. [[Getting Started]]
 2. [[Hardware Description]]
