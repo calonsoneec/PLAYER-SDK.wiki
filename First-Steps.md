@@ -8,4 +8,6 @@
   * Using LEDs
   * Using Buttons
   * Reading LEDs
+* Add new packages using Web Interface
 * Flash FW using Web Interface
+* 
