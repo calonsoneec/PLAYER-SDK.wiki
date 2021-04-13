@@ -1,0 +1,1 @@
+More info in [web](https://github.com/calonsoneec/PLAYER-SDK/wiki/)
