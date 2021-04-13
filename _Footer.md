@@ -1,1 +1,1 @@
-More info in [web](https://github.com/calonsoneec/PLAYER-SDK/wiki/)
+More info [here](https://github.com/calonsoneec/PLAYER-SDK/wiki/)
