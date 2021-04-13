@@ -1,4 +1,4 @@
-h1. INDEX
+# INDEX
 ***
 1. [[Getting Started]]
 2. [[Hardware Description]]
